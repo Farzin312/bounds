@@ -787,8 +787,16 @@
     "2026-12-02": {
       "count": 13,
       "uniques": 7
+    },
+    "2026-12-03": {
+      "count": 1,
+      "uniques": 1
+    },
+    "2026-12-04": {
+      "count": 14,
+      "uniques": 9
     }
   },
-  "total_clones": 5538,
-  "total_uniques": 1806
+  "total_clones": 5553,
+  "total_uniques": 1816
 }
