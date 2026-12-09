@@ -807,8 +807,12 @@
     "2026-12-07": {
       "count": 3,
       "uniques": 3
+    },
+    "2026-12-08": {
+      "count": 15,
+      "uniques": 5
     }
   },
-  "total_clones": 5584,
-  "total_uniques": 1833
+  "total_clones": 5599,
+  "total_uniques": 1838
 }
