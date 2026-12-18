@@ -843,8 +843,12 @@
     "2026-12-16": {
       "count": 1,
       "uniques": 1
+    },
+    "2026-12-17": {
+      "count": 12,
+      "uniques": 8
     }
   },
-  "total_clones": 5616,
-  "total_uniques": 1852
+  "total_clones": 5628,
+  "total_uniques": 1860
 }
